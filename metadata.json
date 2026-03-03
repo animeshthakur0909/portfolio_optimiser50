@@ -1,0 +1,5 @@
+{
+  "name": "Quant Portfolio Optimizer",
+  "description": "Quantitative Portfolio Optimizer using Modern Portfolio Theory and Tiingo API",
+  "requestFramePermissions": []
+}
